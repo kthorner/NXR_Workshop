@@ -1,18 +1,28 @@
 # NXR_Workshop
 Bioinformatics resources for Xenopus data
 
-Useful single cell packages:
-https://github.com/bnprks/BPCells
-https://github.com/constantAmateur/SoupX
-https://github.com/chris-mcginnis-ucsf/DoubletFinder
+Useful single cell packages/libraries:
+- https://github.com/bnprks/BPCells
+- https://github.com/constantAmateur/SoupX
+- https://github.com/chris-mcginnis-ucsf/DoubletFinder
+- https://github.com/pachterlab/kb_python
 
-Tutorials:
-https://satijalab.org/seurat/articles/pbmc3k_tutorial.html
-https://satijalab.org/seurat/articles/sctransform_vignette
-https://satijalab.org/seurat/articles/integration_introduction
+Important Guides/Resources:
+- https://www.sc-best-practices.org/preamble.html
+- https://openproblems.bio/benchmarks
+- https://satijalab.org/seurat/articles/pbmc3k_tutorial.html
+- https://satijalab.org/seurat/articles/sctransform_vignette
+- https://satijalab.org/seurat/articles/integration_introduction
+
+nf-core:
+- https://nf-co.re/rnaseq/3.24.0
+- https://nf-co.re/chipseq/2.1.0
+- https://nf-co.re/atacseq/2.1.2/
 
 Tropicalis CellRanger Reference:
+
 https://mega.nz/file/pqIgWahA#tYuP3KNCmp4CqSUS3NzdaRnFQ5jdirR6ncc1AGOtZVs
 
 Laevis CellRanger Reference:
+
 https://mega.nz/file/o7YACbKS#unAeO2SU3l5fZ2LFKC7Wq98vr3QUDkJLBAkPwpDNV8U
