@@ -1,5 +1,7 @@
-# NXR_Workshop
-Bioinformatics resources for Xenopus data
+# NXR_Workshop - Bioinformatics
+
+View slides:
+- https://docs.google.com/presentation/d/1X5QZjpdID361YrA7zjdZSnnj4ugnfFCmKjJU7NZcdFU/edit?usp=sharing
 
 Useful single cell packages/libraries:
 - https://github.com/bnprks/BPCells
